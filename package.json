@@ -1,0 +1,39 @@
+{
+  "name": "voyage",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "check:data": "tsx scripts/data-check.ts",
+    "check:engine": "tsx scripts/engine-check.ts",
+    "check:ai": "tsx scripts/ai-check.ts",
+    "check:modify": "tsx scripts/modify-check.ts",
+    "check:provider-router": "tsx scripts/provider-router-check.ts",
+    "check:time-model": "tsx scripts/time-model-check.ts",
+    "check:generation-ux": "tsx scripts/generation-ux-check.ts",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@google/genai": "^2.16.0",
+    "@openai-oauth/local": "^2.0.0",
+    "@openai-oauth/openai-client": "^2.0.0",
+    "framer-motion": "^13.1.0",
+    "lucide-react": "^1.31.0",
+    "next": "^16.3.0",
+    "openai": "^7.4.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.3",
+    "@types/node": "^26.2.0",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
+    "puppeteer": "^25.6.0",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.23.12",
+    "typescript": "^7.0.2"
+  }
+}
